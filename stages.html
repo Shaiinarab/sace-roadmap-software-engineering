@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کارگاه ساخت نرم‌افزار — SACE</title>
+<meta name="description" content="هشت مرحله از «ترمینال چیست» تا «یک غریبه بدون تو پروژه‌ات را اجرا می‌کند». Git، تست، API، پایگاه داده، CI و تحویل — به‌اندازهٔ نیاز، با خروجی در هر مرحله. این مسیر پیش‌نیاز نرمِ اکثر مسیرهای دیگر است.">
+<link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css">
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<header><div class="wrap"><nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#projects">خروجی‌ها</a><a href="#circle">حلقه و نقش‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav></div></header>
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">۰۱</span>شروع</a><a href="#roadmap"><span class="n">۰۲</span>نقشه</a><a href="#sace-diag"><span class="n">۰۳</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">۰۴</span>ادامه</a><a href="#circle"><span class="n">۰۵</span>حلقه</a><a href="#sources"><span class="n">۰۶</span>منابع</a><a href="stages.html"><span class="n">۰۷</span>مراحل</a></nav>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="sace-eyebrow">SACE · SE</p>
+<h1>اولین چیزی که <em>واقعاً</em> کار می‌کند.</h1>
+<p class="lead">هشت مرحله از «ترمینال چیست» تا «یک غریبه بدون تو پروژه‌ات را اجرا می‌کند». Git، تست، API، پایگاه داده، CI و تحویل — به‌اندازهٔ نیاز، با خروجی در هر مرحله. این مسیر پیش‌نیاز نرمِ اکثر مسیرهای دیگر است.</p>
+</div></section>
+<section class="section" id="roadmap"><div class="wrap">
+<h2>همهٔ مراحل در یک صفحه</h2>
+<p class="section-note">هر مرحله یک خروجی دارد که می‌شود نشانش داد. اگر خروجی ساخته شد، مرحله تمام است — مستقل از تعداد جلسه یا ساعت.</p>
+<div class="tablewrap"><table><thead><tr><th>#</th><th>مرحله و کارها</th><th>خروجی</th><th>ساعت</th></tr></thead>
+<tbody><tr><td>۱</td><td><b>ماشین خودت را بشناس</b><br><span class="muted">ترمینال، مسیر فایل، اجرای یک اسکریپت و خواندن خطا — بدون ترس.</span><ul class="steps"><li>پوشه بساز، جابه‌جا شو، فایل را با ادیتور باز کن</li><li>یک اسکریپت پایتون بنویس که ورودی بگیرد و چاپ کند</li><li>یک خطای عمدی بساز و پیام خطا را بخوان</li></ul></td><td>یک اسکریپت که نفر دیگر هم اجرا کند</td><td>۸</td></tr><tr><td>۲</td><td><b>Git بدون ترس</b><br><span class="muted">تاریخ تغییرات را بساز، شاخه بزن، ادغام کن و تعارض را حل کن.</span><ul class="steps"><li>commit معنی‌دار بنویس (چه و چرا)</li><li>شاخه بساز، تغییر بده، pull request باز کن</li><li>یک تعارض واقعی بساز و حلش کن</li></ul></td><td>مخزنی با تاریخ خوانا و یک PR ادغام‌شده</td><td>۸</td></tr><tr><td>۳</td><td><b>یک برنامهٔ کوچک که کار کند</b><br><span class="muted">از فایل تا ابزار: ورودی، خروجی، خطای قابل فهم.</span><ul class="steps"><li>یک ابزار خط فرمان با argparse بساز</li><li>ورودی نامعتبر را با پیام روشن رد کن</li><li>خروجی را در فایل بنویس، نه فقط چاپ</li></ul></td><td>ابزاری که با آرگومان کار کند و خطا را بفهماند</td><td>۱۲</td></tr><tr><td>۴</td><td><b>داده را جدی بگیر</b><br><span class="muted">داده را در پایگاه داده بگذار، نه در ذهن یا فایل پراکنده.</span><ul class="steps"><li>جدول طراحی کن و کلید اصلی بگذار</li><li>SELECT/INSERT/UPDATE/JOIN بنویس</li><li>تغییر ساختار را با migration ثبت کن</li></ul></td><td>پایگاه‌داده با پرس‌وجوی مستند</td><td>۱۰</td></tr><tr><td>۵</td><td><b>تست: چیزی که خودت را نجات می‌دهد</b><br><span class="muted">تست را برای باگ واقعی بنویس، نه برای بالا بردن عدد پوشش.</span><ul class="steps"><li>یک باگ پیدا کن و قبل از اصلاح تستش را بنویس</li><li>حالت مرزی را اضافه کن (خالی، منفی، بزرگ)</li><li>تست را عمداً بشکن تا ببینی واقعاً می‌گیرد</li></ul></td><td>مجموعه تستی که یک باگ واقعی گرفته</td><td>۱۰</td></tr><tr><td>۶</td><td><b>واسط و API</b><br><span class="muted">مرز بین بخش‌ها را با قرارداد مشخص کن، نه با حدس.</span><ul class="steps"><li>یک endpoint با ورودی/خروجی JSON بساز</li><li>کدهای خطا را درست انتخاب کن (۴۰۰/۴۰۴/۵۰۰)</li><li>قرارداد را در README بنویس</li></ul></td><td>API با مستند و کدهای خطای درست</td><td>۱۲</td></tr><tr><td>۷</td><td><b>CI و بازبینی</b><br><span class="muted">هر push خودش تست شود؛ بازبینی یک چک‌لیست باشد نه سلیقه.</span><ul class="steps"><li>GitHub Actions بساز: نصب، lint، تست</li><li>یک قاعده بگذار که merge بدون CI سبز ممکن نباشد</li><li>برای PR دیگران با چک‌لیست بازبینی بنویس</li></ul></td><td>خط لولهٔ سبز روی هر PR</td><td>۸</td></tr><tr><td>۸</td><td><b>تحویل: کسی دیگر اجرا کند</b><br><span class="muted">کار تو با رفتن تو از بین نرود.</span><ul class="steps"><li>README بنویس که یک غریبه در ۵ دقیقه اجرا کند</li><li>نسخه بگذار و تغییرات را فهرست کن</li><li>یک دموی ۳ دقیقه‌ای ضبط کن</li></ul></td><td>یک نفر بدون کمک تو پروژه را اجرا می‌کند</td><td>۸</td></tr></tbody></table></div>
+<p><a href="index.html#sace-diag">آزمون تشخیصی: جایت کجاست؟</a></p>
+</div></section>
+
+</main>
+
+<script src="./assets/sace-diag.js"></script>
+</body>
+</html>

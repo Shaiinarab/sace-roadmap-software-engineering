@@ -1,26 +1,42 @@
-# AGENTS.md — sace-roadmap-software-engineering
+# AGENTS.md — SACE Software Engineering Roadmap
 
-Static Persian (RTL) roadmap site, GitHub Pages, no build step at deploy time.
+## Identity
 
-## Structure
+Independent SACE student-learning initiative. This repository does not represent Zand Institute or another institution.
 
-- `track.json` — **source of truth**. All pages and this repo's docs are generated from it.
-- `index.html`, `stages.html` — generated. Do not hand-edit; regenerate instead.
-- `assets/sace-pathway.css`, `assets/sace-diag.js`, `assets/fonts.css` — **shared pathway chrome**,
-  copied from `sace-roadmap-ai`. The Pages workflow asserts the first two exist. Never remove.
-- `SIDEWAYS.md` — companion-track table (year / goal / output / boundary / pass criterion).
+## Canonical content and generated files
 
-## Regenerate
+- track.json is the canonical curriculum data: stages, hours, tasks, outcomes and source references.
+- index.html and stages.html are committed static presentation files.
+- docs/todo.md is a maintained status snapshot.
+- The historical generator path referenced in older documentation is outside this repository and is not available in a clean clone. There is currently no local generator script. Do not claim that a clean clone can regenerate the pages.
+- Until a repository-local generator is added, changes to track.json must be reviewed and manually synchronized with index.html, stages.html, README.md and docs/todo.md.
+- assets/sace-pathway.css, assets/sace-diag.js and assets/fonts.css are shared SACE roadmap assets. Changes to shared assets must be tracked and synchronized deliberately.
+
+## Runtime
+
+- Static Persian RTL website, published by GitHub Pages.
+- No backend or server-rendered fragment endpoint exists in this repository.
+- Do not add Go or htmx to the website runtime merely to standardize the stack.
+- The curriculum may teach Go 1.27.5, TypeScript 7.1.2 and htmx 4.0.2 in an optional capstone; they are learning tools, not dependencies of the static site.
+
+## Local preview and verification
 
 ```bash
-python3 ../../.openclaw/tmp/build-track.py --spec track.json --out . \
-  --assets-from ../ai-roadmap --force
+python3 -m http.server 8000
 ```
 
-## Rules
+Open http://localhost:8000/index.html. Before merging curriculum edits, compare track.json with the two HTML pages and docs/todo.md. Verify every outbound source URL and record the check date.
 
-- `assets/fonts.css` must be linked **before** `assets/sace-pathway.css` in every page.
-- Keep `#sace-diag` as an empty section; the engine fills it from `window.SACE_DIAG`.
-- Do not add a build toolchain. Pages serves static files; `configure-pages@v5` → artifact → deploy.
-- Persian text, `dir="rtl"`. Numbers rendered Persian via the generator.
-- No paid tool may become a prerequisite for any stage.
+## Curriculum quality
+
+- The path has eight stages and 76 planned hours.
+- Six weeks means an intensive schedule of about 12–13 hours/week; offer a 10–13 week part-time interpretation for 6–8 hours/week.
+- Every stage should have a concrete artifact and acceptance evidence.
+- No paid or KYC-only service may be a prerequisite.
+- Distinguish public documentation, free accounts, free compute quotas and paid services.
+- AI may critique, test and ask questions; learners must author, run and explain their own work.
+
+## Wants workflow
+
+Read this file, README.md, AI-LEARNING.md and wants/README.md before work. Claim one open item, write only to its declared target_path, cite primary sources with URLs and access dates, and mark unverified access/cost as OPEN. Update wants.json and wants/README.md only after acceptance criteria are met.

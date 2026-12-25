@@ -20,5 +20,9 @@ Any AI assistant with web/search/code connections can fill these. Students and h
 | `stage-plan-refresh` | curriculum | high | open | Refresh the stage plan for software engineering | `wants/answers/stage-plan.md` |
 | `ask-deep-research-ai-era-software-engineering-path` | deep-research | high | open | Deep research: AI-era software engineering path | `wants/answers/ask-deep-research-ai-era-software-engineering-path.md` |
 
+## Completed answers
+
+- [Software Engineering in 2026](answers/deep-research-2026.md) — 10 free resources, TS7/Go1.27/htmx4 stack, AI-era engineering practices, portfolio and repo audit. Checked 2026-12-25.
+
 ## Schema
 `wants.json` uses schema `sace-wants-v1`. Fields per item: `id`, `type`, `priority`, `status`, `title`, `question`, `target_path`, `format`, `acceptance`, `sources_required`, `filled_by`, `filled_at`, `evidence`.

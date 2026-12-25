@@ -145,3 +145,13 @@ API key، secret، داده کاربر و کد محرمانه را در سروی
 تمام منابع در ۲۰۲۶-۱۲-۲۵ بررسی شدند؛ دسترسی ایران برای سرویس‌های میزبانی‌شده OPEN است.
 
 **وضعیت:** گزارش پژوهشی تکمیل است. Generator محلی، live link audit و بازنویسی زمان‌بندی/track.json کارهای جداگانه‌اند.
+
+
+## Documentation follow-up (2026-12-25)
+
+- Rewrote AGENTS.md to remove inaccessible workspace paths and document the missing local generator accurately.
+- Rewrote README.md with the 76-hour estimate, intensive/part-time schedule, optional TS7/Go1.27/htmx4 capstone and no-paid-tool boundary.
+- Fixed SIDEWAYS.md links and the Persian typo; corrected llms.txt project identity.
+- Refreshed docs/todo.md as a dated snapshot and recorded the local-generator and live-link-audit gaps.
+
+The local generator, full HTTP link audit, curriculum capstone changes and live access from Iran remain OPEN.

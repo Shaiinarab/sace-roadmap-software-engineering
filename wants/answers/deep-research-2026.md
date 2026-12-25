@@ -50,7 +50,7 @@ TypeScript 7.1.2 در ۱۷ دسامبر ۲۰۲۶ منتشر شده است. ای�
 
 ### ۲. Go 1.27
 
-Go 1.27.0 در ۱۹ اوت ۲۰۲۶ منتشر شد و Go 1.27.5 در ۸ دسامبر ۲۰۲۶ شامل اصلاحات امنیتی و bug fix در چند بخش استاندارد library از جمله encoding/json و net/http است. برای دوره، patch version را pin کن و تست، vet، race detector، fuzzing و context cancellation را در مسیر اصلی قرار بده.
+Go 1.27.0 در ۱۹ اوت ۲۰۲۶ منتشر شد و Go 1.27.5 در ۸ دسامبر ۲۰۲۶ شامل اصلاحات امنیتی و bug fix در چند بخش استاندارد library از جمله encoding/json و net/http است. برای پروژه Go، patch version را pin کن و `go test ./...`، `go vet ./...`، تست race در کد concurrent و fuzz test برای parser/ورودی‌های مرزی را متناسب با پروژه قرار بده. لازم نیست همه ابزارها را از مرحله اول آموزش بدهی.
 
 ### ۳. htmx 4
 
@@ -60,12 +60,23 @@ Go 1.27.0 در ۱۹ اوت ۲۰۲۶ منتشر شد و Go 1.27.5 در ۸ دسا�
 
 AI کدنویسی، تولید تست و code review را سریع‌تر می‌کند، اما خروجی fluent به معنی خروجی درست نیست. DORA 2025 نتیجه می‌گیرد AI نقاط قوت و ضعف سیستم موجود را تقویت می‌کند. بنابراین quality gate، تست، review، observability و release discipline باید قبل از افزایش استفاده از AI وجود داشته باشند.
 
-### ۵. امنیت و observability بالغ‌تر شده‌اند
+### ۵. امنیت نرم‌افزار و زنجیره تأمین
 
-- OWASP Top 10 2025 جدیدترین نسخه منتشرشده برای آگاهی‌بخشی امنیت وب است.
-- OWASP ASVS 5.0 استاندارد قابل‌راستی‌آزمایی‌تری برای طراحی و تست است.
-- OpenTelemetry، traces، metrics و logs را با APIهای vendor-neutral یکپارچه می‌کند.
-- MCP به ابزارها و agentها امکان اتصال استانداردتر می‌دهد؛ این اتصال بدون least privilege، consent و audit خطرناک است.
+- **OWASP Top 10:2025** یک سند آگاهی‌بخشی است، نه checklist جامع انطباق. نسخه ۲۰۲۵ دسته مستقل A03 برای Software Supply Chain Failures را اضافه کرده و A10 را به Mishandling of Exceptional Conditions اختصاص داده است.
+- **OWASP ASVS 5.0.0** در ۳۰ مه ۲۰۲۵ منتشر شد. بر خلاف Top 10، ASVS الزامات قابل آزمون برای کنترل‌های امنیتی برنامه ارائه می‌دهد. برای یک capstone کوچک، یک زیرمجموعه متناسب از الزامات انتخاب کن؛ ادعای «گواهی ASVS» نکن.
+- **SLSA 1.2** در ۲۴ نوامبر ۲۰۲۵ منتشر و Approved شد. افزوده شدن Source Track یعنی provenance فقط درباره artifact ساخته‌شده نیست؛ اعتماد به فرآیند مدیریت و بازبینی source code نیز بخشی از زنجیره تأمین است.
+- **OpenSSF Scorecard** می‌تواند چندین رفتار امنیتی مخزن و وابستگی‌ها را با heuristicهای قابل توضیح ارزیابی کند؛ امتیاز کل آن گزارش قطعی امنیت یا گواهی انطباق نیست. checkهای منفرد و false positive/false negativeها را بررسی کن.
+- مستندات GitHub درباره **artifact attestations** توضیح می‌دهند که attestation ادعای رمزنگاری‌شده درباره منشأ build یا SBOM است؛ این مدرک کمک می‌کند منشأ artifact بررسی شود، اما به‌تنهایی امن بودن artifact را تضمین نمی‌کند.
+
+### ۶. Observability و عملیات
+
+- OpenTelemetry یک چارچوب vendor-neutral برای تولید، جمع‌آوری و export کردن traces، metrics و logs است. در پروژه آموزشی ابتدا فقط یک request end-to-end را trace کن؛ dashboard پیچیده یا چند سرویس را پیش‌نیاز نکن.
+- مشخصات OpenTelemetry در ۱۸ دسامبر ۲۰۲۶ به نسخه 1.64.0 رسید. در مسیر آموزشی، مفهوم semantic conventions و compatibility مهم‌تر از حفظ کردن شماره نسخه است.
+
+### ۷. AI در مهندسی نرم‌افزار
+
+- DORA 2025 گزارش می‌کند AI عمدتاً نقش amplifier دارد و بازده استفاده به کیفیت سیستم کاری، بازخورد، تست و همکاری تیم وابسته است. گزارش پژوهشی DORA را research report بدان، نه یک استاندارد رسمی یا قانون علّی برای هر تیم.
+- برای کار روزمره، AI می‌تواند تست، خلاصه PR یا نقد طراحی پیشنهاد دهد؛ اما نتیجه باید با اجرای واقعی، source code و review انسانی بررسی شود.
 
 ## پ) بررسی مخزن و سایت
 
@@ -141,6 +152,15 @@ API key، secret، داده کاربر و کد محرمانه را در سروی
 - OpenTelemetry docs — https://opentelemetry.io/docs/
 - DORA 2025 report — https://dora.dev/research/2025/dora-report/
 - MCP specification 2026-07-28 — https://modelcontextprotocol.org/specification/2026-07-28/basic
+
+
+- SLSA v1.2 specification (Approved; Source Track) — https://slsa.dev/spec/v1.2/
+- SLSA v1.2 announcement (2025-11-24) — https://slsa.dev/blog/2025/11/announce-slsa-v1.2
+- OpenSSF Scorecard — https://github.com/ossf/scorecard
+- OWASP Top 10:2025 — https://owasp.org/Top10/2025/
+- OWASP ASVS 5.0.0 (published 2025-05-30) — https://asvs.owasp.org/
+- GitHub artifact attestations and supply-chain security — https://github.com/github/docs/blob/main/content/code-security/concepts/supply-chain-security/supply-chain-security.md
+- OpenTelemetry specification releases (1.64.0, 2026-12-18) — https://github.com/open-telemetry/opentelemetry-specification/releases
 
 تمام منابع در ۲۰۲۶-۱۲-۲۵ بررسی شدند؛ دسترسی ایران برای سرویس‌های میزبانی‌شده OPEN است.
 

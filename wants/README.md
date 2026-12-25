@@ -17,7 +17,7 @@ Any AI assistant with web/search/code connections can fill these. Students and h
 | `deep-research-2026` | deep-research | high | filled | [Software Engineering in 2026](answers/deep-research-2026.md) | `wants/answers/deep-research-2026.md` |
 | `ai-learning-plan` | ai-learning | high | filled | [Four-week AI-assisted study plan](answers/ai-learning-plan.md) | `wants/answers/ai-learning-plan.md` |
 | `link-audit` | content-audit | medium | open | Link audit for software engineering (https://shaiinarab.github.io/sace-roadmap-software-engineering/) | `wants/answers/link-audit.md` |
-| `stage-plan-refresh` | curriculum | high | claimed | Refresh the stage plan for software engineering | `wants/answers/stage-plan.md` |
+| `stage-plan-refresh` | curriculum | high | filled | [Verifiable 76-hour software engineering stage plan](answers/stage-plan.md) | `wants/answers/stage-plan.md` |
 | `ask-deep-research-ai-era-software-engineering-path` | deep-research | high | open | Deep research: AI-era software engineering path | `wants/answers/ask-deep-research-ai-era-software-engineering-path.md` |
 
 ## Completed answers

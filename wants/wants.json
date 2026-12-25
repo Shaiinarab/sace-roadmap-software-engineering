@@ -114,7 +114,7 @@
       "id": "stage-plan-refresh",
       "type": "curriculum",
       "priority": "high",
-      "status": "open",
+      "status": "claimed",
       "title": "Refresh the stage plan for software engineering",
       "question": "Audit the current stages in this software engineering roadmap against Zand curricula, Iranian infrastructure needs and 2026 tools. Propose a revised stage table: stage, outcome, project, evidence, AI role, time estimate. Keep the pathway standard (start card, diagnostic, next-steps, stages page).",
       "target_path": "wants/answers/stage-plan.md",
@@ -127,7 +127,8 @@
       "sources_required": false,
       "filled_by": null,
       "filled_at": null,
-      "evidence": []
+      "evidence": [],
+      "claimed_by": "GPT-6 using GitHub, Exa and Context7"
     },
     {
       "id": "ask-deep-research-ai-era-software-engineering-path",

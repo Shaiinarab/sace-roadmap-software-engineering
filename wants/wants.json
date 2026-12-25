@@ -29,7 +29,7 @@
       "id": "deep-research-2026",
       "type": "deep-research",
       "priority": "high",
-      "status": "claimed",
+      "status": "filled",
       "title": "Deep research: software engineering in 2026 for Iranian students",
       "question": "Research the 2026 state of software engineering for an Iranian university student with no credit card and no KYC. Map: (a) the 10 highest-value free/accessible resources (courses, docs, tools, communities) with URLs and access dates; (b) what changed since 2024 (new tools, standards, libraries, models); (c) dead links or outdated stages in https://shaiinarab.github.io/sace-roadmap-software-engineering/; (d) the minimum project portfolio that proves real skill; (e) 5 creative ways AI can guide learning without replacing thinking.",
       "target_path": "wants/answers/deep-research-2026.md",
@@ -40,9 +40,26 @@
         "At least 5 concrete proposed changes cite a file or section in this repo"
       ],
       "sources_required": true,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": [],
+      "filled_by": "GPT-6 via GitHub and web research",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://www.typescriptlang.org/docs/",
+        "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+        "https://go.dev/tour/welcome/",
+        "https://go.dev/doc/",
+        "https://go.dev/doc/devel/release",
+        "https://four.htmx.org/docs/",
+        "https://github.com/skills/introduction-to-github",
+        "https://developer.mozilla.org/en-US/docs/Web",
+        "https://www.postgresql.org/docs/current/",
+        "https://docs.docker.com/get-started/",
+        "https://docs.github.com/en/actions",
+        "https://github.com/OWASP/ASVS",
+        "https://owasp.org/www-project-top-ten/",
+        "https://opentelemetry.io/docs/",
+        "https://dora.dev/research/2025/dora-report/",
+        "https://modelcontextprotocol.org/specification/2026-07-28/basic"
+      ],
       "claimed_by": "GPT-6 via GitHub and web research"
     },
     {

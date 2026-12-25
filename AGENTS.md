@@ -19,14 +19,22 @@ Independent SACE student-learning initiative. This repository does not represent
 - No backend or server-rendered fragment endpoint exists in this repository.
 - Do not add Go or htmx to the website runtime merely to standardize the stack.
 - The curriculum may teach Go 1.27.5, TypeScript 7.1.2 and htmx 4.0.2 in an optional capstone; they are learning tools, not dependencies of the static site.
+- The shared diagnostic renderer must use DOM construction and textContent, never innerHTML for configuration or user-facing text. Outbound links are HTTPS-only and use rel=noopener noreferrer.
+- The eight-question diagnostic is an orientation aid, not a standardized assessment or evidence of mastery.
 
 ## Local preview and verification
 
+Node.js 24+ and npm are required for checks; the published site remains static HTML/CSS/JS and does not bundle TypeScript into runtime code.
+
 ```bash
+npm ci
+npm run check
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000/index.html. Before merging curriculum edits, compare track.json with the two HTML pages and docs/todo.md. Verify every outbound source URL and record the check date.
+Open http://localhost:8000/index.html. The `check` script type-checks the shared diagnostic engine and validates stage count, hours, question/answer parity between `track.json` and `index.html`, page navigation and safe rendering expectations. It does not test live outbound HTTP links; that remains a separate link-audit task.
+
+Before merging curriculum edits, compare track.json with both HTML pages and docs/todo.md. Update the validator when the curriculum changes, and record the check date for external sources.
 
 ## Curriculum quality
 

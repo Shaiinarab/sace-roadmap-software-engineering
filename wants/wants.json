@@ -4,7 +4,7 @@
   "repo_url": "https://github.com/Shaiinarab/sace-roadmap-software-engineering",
   "live_url": "https://shaiinarab.github.io/sace-roadmap-software-engineering/",
   "kind": "roadmap",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "protocol": {
     "read_first": [
       "AGENTS.md (if present)",
@@ -29,7 +29,7 @@
       "id": "deep-research-2026",
       "type": "deep-research",
       "priority": "high",
-      "status": "open",
+      "status": "filled",
       "title": "Deep research: software engineering in 2026 for Iranian students",
       "question": "Research the 2026 state of software engineering for an Iranian university student with no credit card and no KYC. Map: (a) the 10 highest-value free/accessible resources (courses, docs, tools, communities) with URLs and access dates; (b) what changed since 2024 (new tools, standards, libraries, models); (c) dead links or outdated stages in https://shaiinarab.github.io/sace-roadmap-software-engineering/; (d) the minimum project portfolio that proves real skill; (e) 5 creative ways AI can guide learning without replacing thinking.",
       "target_path": "wants/answers/deep-research-2026.md",
@@ -40,15 +40,33 @@
         "At least 5 concrete proposed changes cite a file or section in this repo"
       ],
       "sources_required": true,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 via GitHub and web research",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://www.typescriptlang.org/docs/",
+        "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+        "https://go.dev/tour/welcome/",
+        "https://go.dev/doc/",
+        "https://go.dev/doc/devel/release",
+        "https://four.htmx.org/docs/",
+        "https://github.com/skills/introduction-to-github",
+        "https://developer.mozilla.org/en-US/docs/Web",
+        "https://www.postgresql.org/docs/current/",
+        "https://docs.docker.com/get-started/",
+        "https://docs.github.com/en/actions",
+        "https://github.com/OWASP/ASVS",
+        "https://owasp.org/www-project-top-ten/",
+        "https://opentelemetry.io/docs/",
+        "https://dora.dev/research/2025/dora-report/",
+        "https://modelcontextprotocol.org/specification/2026-07-28/basic"
+      ],
+      "claimed_by": "GPT-6 via GitHub and web research"
     },
     {
       "id": "ai-learning-plan",
       "type": "ai-learning",
       "priority": "high",
-      "status": "open",
+      "status": "filled",
       "title": "Turn AI-LEARNING.md into a 4-week AI-assisted study plan for software engineering",
       "question": "Using AI-LEARNING.md and the current stages of software engineering, design a concrete 4-week plan: weekly diagnostic (5 questions), one guided project, Socratic prompts, AI-use declaration, and an AI-free 10-minute micro-viva. Cite learning-science evidence from 2025-2026 and keep tools free or low-cost in Iran.",
       "target_path": "wants/answers/ai-learning-plan.md",
@@ -59,9 +77,19 @@
         "All sources have URLs and dates"
       ],
       "sources_required": true,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 using GitHub, Exa, Context7 and Consensus",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://consensus.app/papers/gardella-prather-fast-and-forgettable-a-controlled-study-of-novices/w:aa1c6463-e3ea-43f6-b754-f1c016a2be8a/?utm_source=chatgpt",
+        "https://consensus.app/papers/grewe-vedislav-using-generative-ai-in-higher-programming/w:1ef40fd6-474e-4aed-a377-7090c710ce22/?utm_source=chatgpt",
+        "https://consensus.app/papers/maier-gunzenhäuser-a-metaanalysis-of-the-effect-of-generative-ai-on/w:b61abf1c-9ea0-4152-899d-512817298a4a/?utm_source=chatgpt",
+        "https://consensus.app/papers/anders-speltz-developing-generative-ai-literacies-through/w:ff34326f-ed55-4b84-b79a-ff32ef94f8e3/?utm_source=chatgpt",
+        "https://docs.python.org/3/library/argparse.html",
+        "https://git-scm.com/docs/",
+        "https://github.com/skills/introduction-to-github",
+        "https://docs.github.com/en/pull-requests/get-started/about-pull-requests"
+      ],
+      "claimed_by": "GPT-6 using GitHub, Exa and Context7"
     },
     {
       "id": "link-audit",
@@ -86,7 +114,7 @@
       "id": "stage-plan-refresh",
       "type": "curriculum",
       "priority": "high",
-      "status": "open",
+      "status": "filled",
       "title": "Refresh the stage plan for software engineering",
       "question": "Audit the current stages in this software engineering roadmap against Zand curricula, Iranian infrastructure needs and 2026 tools. Propose a revised stage table: stage, outcome, project, evidence, AI role, time estimate. Keep the pathway standard (start card, diagnostic, next-steps, stages page).",
       "target_path": "wants/answers/stage-plan.md",
@@ -97,9 +125,22 @@
         "Changes reference actual files in this repo"
       ],
       "sources_required": false,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 using GitHub, Exa and Context7",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://docs.python.org/3/tutorial/",
+        "https://docs.python.org/3/library/argparse.html",
+        "https://sqlite.org/docs.html",
+        "https://git-scm.com/docs/",
+        "https://docs.python.org/3/library/unittest.html",
+        "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+        "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target",
+        "https://asvs.owasp.org/",
+        "https://owasp.org/Top10/2025/",
+        "https://github.com/ossf/scorecard",
+        "https://slsa.dev/spec/v1.2/"
+      ],
+      "claimed_by": "GPT-6 using GitHub, Exa and Context7"
     },
     {
       "id": "ask-deep-research-ai-era-software-engineering-path",

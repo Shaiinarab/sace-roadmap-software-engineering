@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="SOFTWARE ENGINEERING">
+<defs>
+<linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#fca5a5"/></linearGradient>
+<linearGradient id="gb" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fca5a5"/><stop offset="1" stop-color="#86efac"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#86efac" stop-opacity=".32"/><stop offset="1" stop-color="#86efac" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern>
+</defs>
+<rect x="14" y="14" width="532" height="392" rx="22" fill="#071216" fill-opacity=".28" stroke="#fff" stroke-opacity=".14"/>
+<rect x="14" y="14" width="532" height="392" rx="22" fill="url(#grid)"/>
+<circle cx="280" cy="210" r="170" fill="url(#glow)"/>
+<path d="M42 62h20M42 62v-18M518 62h-20M518 62v-18M42 358h20M42 358v18M518 358h-20M518 358v18" fill="none" stroke="#86efac" stroke-opacity=".5" stroke-width="2"/>
+<text x="44" y="50" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" letter-spacing="2" fill="#86efac" fill-opacity=".85">SOFTWARE ENGINEERING</text>
+<rect x="468" y="30" width="50" height="26" rx="6" fill="#fff" fill-opacity=".06" stroke="#fca5a5" stroke-opacity=".55"/>
+<text x="493" y="47" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" font-size="12" fill="#fca5a5">SE</text>
+<g fill="none" stroke="url(#ga)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M208 136L138 206L208 276"/><path d="M352 136L422 206L352 276"/></g>
+<path d="M300 132L260 280" stroke="url(#gb)" stroke-width="6" stroke-linecap="round"/>
+<g fill="none" stroke="url(#gb)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><circle cx="280" cy="330" r="0"/><path d="M158 318h72v-28h52M394 318h-36"/></g>
+<g fill="#fca5a5"><circle cx="158" cy="318" r="5"/><circle cx="282" cy="290" r="5"/><circle cx="394" cy="318" r="5"/></g>
+<g stroke="url(#ga)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="#86efac" fill-opacity=".06"><rect x="154" y="94" width="80" height="26" rx="6"/><rect x="336" y="284" width="70" height="24" rx="6"/></g>
+<text x="280" y="382" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#fff" fill-opacity=".55">DESIGN → BUILD → MAINTAIN</text>
+</svg>
